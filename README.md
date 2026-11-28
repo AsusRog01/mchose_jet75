@@ -1,6 +1,6 @@
 # MCHOSE Jet 75 - SignalRGB Plugin ⌨️✨
 
-A built-from-luk_krm"s MCHOSE Ace 60 code that is fully reverse-engineered SignalRGB plugin. Link to the [**MCHOSE Jet 75**](https://www.mchose.store/products/mchose-jet-75-hall-effect-magnetic-switch-gaming-keyboard) keyboard. 
+A built-from-luk_krm"s MCHOSE Ace 68 code that is fully reverse-engineered SignalRGB plugin. Link to the [**MCHOSE Jet 75**](https://www.mchose.store/products/mchose-jet-75-hall-effect-magnetic-switch-gaming-keyboard) keyboard. 
 
 This plugin seamlessly integrates the keyboard into [SignalRGB](https://signalrgb.com/), allowing full synchronization of your RGB lighting effects with the rest of your setup.
 
