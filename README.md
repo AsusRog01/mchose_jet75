@@ -1,3 +1,4 @@
+###I AM UPDATING THIS TOMOROW THIS README IS INCOMPLETE (the code isn't) 
 # MCHOSE Jet 75 - SignalRGB Plugin ⌨️✨
 
 A built-from-luk_krm"s MCHOSE Ace 68 code that is fully reverse-engineered SignalRGB plugin. Link to the [**MCHOSE Jet 75**](https://www.mchose.store/products/mchose-jet-75-hall-effect-magnetic-switch-gaming-keyboard) keyboard. 
@@ -18,3 +19,5 @@ Installation is super easy and can be done directly via the Add-on Manager in Si
 4. Click the **+ Add-on** button.
 5. Paste the following GitHub link into the field:
    [https://github.com/Luk-Krn/mchose_ace68.git](https://github.com/Luk-Krn/mchose_ace68.git)
+
+(https://github.com/AsusRog01/mchose_jet75.git)
