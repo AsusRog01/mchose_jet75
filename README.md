@@ -18,6 +18,4 @@ Installation is super easy and can be done directly via the Add-on Manager in Si
 3. Select **Add-ons** from the left menu.
 4. Click the **+ Add-on** button.
 5. Paste the following GitHub link into the field:
-   [https://github.com/Luk-Krn/mchose_ace68.git](https://github.com/Luk-Krn/mchose_ace68.git)
-
-(https://github.com/AsusRog01/mchose_jet75.git)
+   [https://github.com/Luk-Krn/mchose_ace68.git](https://github.com/AsusRog01/mchose_jet75.git)
